@@ -82,7 +82,7 @@ flutter run
 Saynote is a voice memo service: you talk, the memo is saved, and AI adds a summary and emotion tags. This repository is the Flutter app that brings the web app [voicememo](https://github.com/zzang535/voicememo) to smartphones. The app shows the web features as they are and handles only the native parts, such as microphone permission.
 
 - **Period**: September 2025 – November 2025
-- **Role**: Solo. App implementation and release build setup
+- **Role**: Personal project. App implementation and release build setup
 - **Repositories**: Mobile app (this repo) · Web app [voicememo](https://github.com/zzang535/voicememo)
 
 ### Key Features
@@ -140,7 +140,7 @@ flutter run
 Saynote(세이노트)는 말하면 메모가 남고 AI가 요약과 감정 태그를 붙이는 음성 메모 서비스입니다. 이 저장소는 웹 앱 [voicememo](https://github.com/zzang535/voicememo)를 스마트폰에서 쓰게 만든 Flutter 앱입니다. 웹 기능은 그대로 앱에 싣고, 마이크 권한 같은 네이티브 쪽 처리만 앱이 맡습니다.
 
 - **기간**: 2025년 9월 ~ 2025년 11월
-- **역할**: 1인 개발. 앱 구현 · 스토어 배포용 빌드 설정
+- **역할**: 개인 프로젝트. 앱 구현 · 스토어 배포용 빌드 설정
 - **저장소**: 모바일 앱(이 저장소) · 웹 앱 [voicememo](https://github.com/zzang535/voicememo)
 
 ### 주요 기능
